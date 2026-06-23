@@ -17,11 +17,10 @@ def decode(code: str) -> int:
     res = 0
     for char in code[::-1]:
         position_in_base_string = base_string.index(char)
-        res += 62^position_in_base_string
+        res = res * 62 + position_in_base_string
     return res
 
-print(decode("hnd"))
-print(encode(12345))
+
 
 
 
